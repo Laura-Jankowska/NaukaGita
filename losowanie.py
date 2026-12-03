@@ -4,12 +4,15 @@
 
 from random import random
 
-
 numer = random.randint (1, 100)
-numergracza = int(input("Podaj liczbę: "))
-if numergracza < numer:
-    print ("Twoja liczba jest mniejsza od wylosowanej")
-elif numergracza > numer:
-    print ("Twoja liczba jest większa od wylosowanej")
-else:
-    print ("Wygrałeś!")
+
+
+while numer != numergracza:
+
+    numergracza = int(input("Podaj liczbę: "))
+    if numergracza < numer:
+       print ("Twoja liczba jest mniejsza od wylosowanej")
+    elif numergracza > numer:
+        print ("Twoja liczba jest większa od wylosowanej")
+    else:
+        print ("Wygrałeś!")
